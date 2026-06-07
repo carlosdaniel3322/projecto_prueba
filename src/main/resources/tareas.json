@@ -1,0 +1,44 @@
+[
+    {
+        "descripcion": "Procesar pedido de daniel",
+        "estado": "Pendiente",
+        "idTarea": 2,
+        "fechaCreacion": "2025-12-10",
+        "idPedido": 11
+    },
+    {
+        "descripcion": "Procesar pedido de velasquez",
+        "estado": "Pendiente",
+        "idTarea": 3,
+        "fechaCreacion": "2025-12-10",
+        "idPedido": 13
+    },
+    {
+        "descripcion": "Procesar pedido de bedregal",
+        "estado": "Pendiente",
+        "idTarea": 4,
+        "fechaCreacion": "2025-12-10",
+        "idPedido": 18
+    },
+    {
+        "descripcion": "Procesar pedido de carlos",
+        "estado": "Pendiente",
+        "idTarea": 5,
+        "fechaCreacion": "2026-05-11",
+        "idPedido": 4545
+    },
+    {
+        "descripcion": "Procesar pedido de nose",
+        "estado": "Pendiente",
+        "idTarea": 6,
+        "fechaCreacion": "2026-05-11",
+        "idPedido": 123
+    },
+    {
+        "descripcion": "Procesar pedido de gfhjgjh",
+        "estado": "Pendiente",
+        "idTarea": 7,
+        "fechaCreacion": "2026-05-11",
+        "idPedido": 45
+    }
+]

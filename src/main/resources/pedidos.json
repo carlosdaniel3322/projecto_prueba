@@ -1,0 +1,44 @@
+[
+    {
+        "fecha": "2025-12-08",
+        "cliente": "carlos",
+        "estado": "enviado",
+        "id": 14
+    },
+    {
+        "fecha": "2025-12-10",
+        "cliente": "daniel",
+        "estado": "en preparación",
+        "id": 11
+    },
+    {
+        "fecha": "2025-12-10",
+        "cliente": "velasquez",
+        "estado": "pendiente",
+        "id": 13
+    },
+    {
+        "fecha": "2025-12-10",
+        "cliente": "bedregal",
+        "estado": "en preparación",
+        "id": 18
+    },
+    {
+        "fecha": "2026-05-11",
+        "cliente": "carlos",
+        "estado": "pendiente",
+        "id": 4545
+    },
+    {
+        "fecha": "2026-05-11",
+        "cliente": "nose",
+        "estado": "pendiente",
+        "id": 123
+    },
+    {
+        "fecha": "2026-05-11",
+        "cliente": "gfhjgjh",
+        "estado": "pendiente",
+        "id": 45
+    }
+]
